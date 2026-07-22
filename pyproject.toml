@@ -1,0 +1,12 @@
+[project]
+name = "model-json-guard"
+version = "0.1.0"
+description = "Validate model JSON responses against a schema and quarantine bad rows."
+authors = [{ name = "bone0705" }]
+requires-python = ">=3.10"
+
+[project.scripts]
+model-guard = "guard.cli:main"
+
+[tool.setuptools]
+packages = ["guard"]
